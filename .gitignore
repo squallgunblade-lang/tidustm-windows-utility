@@ -1,0 +1,6 @@
+*.exe
+*.zip
+*.pdb
+*.res
+dist/
+__pycache__/
